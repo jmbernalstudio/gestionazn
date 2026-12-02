@@ -1,6 +1,6 @@
 /* Generado por herramientas/actualizar.py desde rfaf.es y educationleague.es. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-01T13:16:35+00:00",
+ "actualizado": "2026-12-02T13:16:00+00:00",
  "equipos": [
   {
    "id": "senior",
@@ -516,7 +516,7 @@ window.DATOS = {
     {
      "pos": 11,
      "equipo": "C.D. CASTILBLANCO F.C.",
-     "pts": 10,
+     "pts": 9,
      "j": 10,
      "g": 3,
      "e": 1,
@@ -4284,7 +4284,7 @@ window.DATOS = {
     {
      "j": 11,
      "fecha": "2026-12-06",
-     "hora": null,
+     "hora": "17:00",
      "casa": false,
      "rival": "SECCION DEPORTIVA FUNDACION REAL BETIS BALOMPIE",
      "campo": "Dos Hermanas - CIUDAD DEPORTIVA RAFAEL GORDILLO (F11-F7)",
@@ -5526,11 +5526,6 @@ window.DATOS = {
        "h": "15:00"
       },
       {
-       "l": "SECCION DEPORTIVA FUNDACION REAL BETIS BALOMPIE",
-       "v": "C.D. AZNALCOLLAR FUTBOL BASE",
-       "f": "2026-12-06"
-      },
-      {
        "l": "ATCO. ALGABEÑO \"B\"",
        "v": "GUILLENA C.F.",
        "f": "2026-12-06",
@@ -5541,6 +5536,12 @@ window.DATOS = {
        "v": "A.D. SAN JOSE \"B\"",
        "f": "2026-12-06",
        "h": "14:00"
+      },
+      {
+       "l": "SECCION DEPORTIVA FUNDACION REAL BETIS BALOMPIE",
+       "v": "C.D. AZNALCOLLAR FUTBOL BASE",
+       "f": "2026-12-06",
+       "h": "17:00"
       }
      ],
      "descansa": [
@@ -6769,12 +6770,12 @@ window.DATOS = {
     {
      "pos": 8,
      "equipo": "U.D. RINCONADA \"B\"",
-     "pts": 6,
-     "j": 7,
-     "g": 2,
+     "pts": 9,
+     "j": 8,
+     "g": 3,
      "e": 0,
      "p": 5,
-     "gf": 18,
+     "gf": 28,
      "gc": 22
     },
     {
@@ -6814,12 +6815,12 @@ window.DATOS = {
      "pos": 12,
      "equipo": "BRENES BALOMPIE \"B\"",
      "pts": 1,
-     "j": 7,
+     "j": 8,
      "g": 0,
      "e": 1,
-     "p": 6,
+     "p": 7,
      "gf": 6,
-     "gc": 62
+     "gc": 72
     }
    ],
    "escudos": {
@@ -7306,6 +7307,10 @@ window.DATOS = {
       {
        "l": "BRENES BALOMPIE \"B\"",
        "v": "U.D. RINCONADA \"B\"",
+       "g": [
+        0,
+        10
+       ],
        "f": "2026-12-01",
        "h": "17:30"
       },
@@ -18547,11 +18552,6 @@ window.DATOS = {
      "fecha": "2026-12-08",
      "partidos": [
       {
-       "l": "C.D. INTERNACIONAL DE SEVILLA",
-       "v": "UNION BALOMPEDICA LEBRIJANA",
-       "f": "2026-12-08"
-      },
-      {
        "l": "ISLA CRISTINA C.F.",
        "v": "PALMA DEL RIO ATLETICO C.F.",
        "f": "2026-12-08"
@@ -18590,6 +18590,11 @@ window.DATOS = {
        "l": "CASTILLEJA C.F.",
        "v": "C.D. MOGUER",
        "f": "2026-12-08"
+      },
+      {
+       "l": "C.D. INTERNACIONAL DE SEVILLA",
+       "v": "UNION BALOMPEDICA LEBRIJANA",
+       "f": "2026-12-08"
       }
      ],
      "descansa": [
@@ -18601,13 +18606,13 @@ window.DATOS = {
      "fecha": "2026-12-13",
      "partidos": [
       {
-       "l": "UNION BALOMPEDICA LEBRIJANA",
-       "v": "MONTILLA C.F.",
+       "l": "PALMA DEL RIO ATLETICO C.F.",
+       "v": "C.D. INTERNACIONAL DE SEVILLA",
        "f": "2026-12-13"
       },
       {
-       "l": "PALMA DEL RIO ATLETICO C.F.",
-       "v": "C.D. INTERNACIONAL DE SEVILLA",
+       "l": "UNION BALOMPEDICA LEBRIJANA",
+       "v": "MONTILLA C.F.",
        "f": "2026-12-13"
       },
       {
