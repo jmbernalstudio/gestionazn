@@ -1,6 +1,6 @@
 /* Generado por herramientas/actualizar.py desde rfaf.es y educationleague.es. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-04T13:13:15+00:00",
+ "actualizado": "2026-12-05T13:16:00+00:00",
  "equipos": [
   {
    "id": "senior",
@@ -4534,12 +4534,12 @@ window.DATOS = {
     {
      "pos": 1,
      "equipo": "LORA C.F. \"B\"",
-     "pts": 27,
-     "j": 10,
-     "g": 9,
+     "pts": 30,
+     "j": 11,
+     "g": 10,
      "e": 0,
      "p": 1,
-     "gf": 85,
+     "gf": 100,
      "gc": 4
     },
     {
@@ -4566,6 +4566,17 @@ window.DATOS = {
     },
     {
      "pos": 4,
+     "equipo": "C.D. VENTAS DE LAS PAJANOSAS",
+     "pts": 22,
+     "j": 10,
+     "g": 7,
+     "e": 1,
+     "p": 2,
+     "gf": 47,
+     "gc": 13
+    },
+    {
+     "pos": 5,
      "equipo": "ALCALA DEL RIO C.F. \"B\"",
      "pts": 20,
      "j": 10,
@@ -4573,17 +4584,6 @@ window.DATOS = {
      "e": 2,
      "p": 2,
      "gf": 43,
-     "gc": 13
-    },
-    {
-     "pos": 5,
-     "equipo": "C.D. VENTAS DE LAS PAJANOSAS",
-     "pts": 19,
-     "j": 9,
-     "g": 6,
-     "e": 1,
-     "p": 2,
-     "gf": 45,
      "gc": 13
     },
     {
@@ -4645,12 +4645,12 @@ window.DATOS = {
      "pos": 11,
      "equipo": "C.D. CASTILBLANCO F.C.",
      "pts": 7,
-     "j": 10,
+     "j": 11,
      "g": 2,
      "e": 1,
-     "p": 7,
+     "p": 8,
      "gf": 22,
-     "gc": 31
+     "gc": 33
     },
     {
      "pos": 12,
@@ -4678,12 +4678,12 @@ window.DATOS = {
      "pos": 14,
      "equipo": "BRENES BALOMPIE \"B\"",
      "pts": 0,
-     "j": 9,
+     "j": 10,
      "g": 0,
      "e": 0,
-     "p": 9,
+     "p": 10,
      "gf": 10,
-     "gc": 86
+     "gc": 101
     },
     {
      "pos": 15,
@@ -5522,12 +5522,20 @@ window.DATOS = {
       {
        "l": "C.D. VENTAS DE LAS PAJANOSAS",
        "v": "C.D. CASTILBLANCO F.C.",
+       "g": [
+        2,
+        0
+       ],
        "f": "2026-12-04",
        "h": "18:30"
       },
       {
        "l": "BRENES BALOMPIE \"B\"",
        "v": "LORA C.F. \"B\"",
+       "g": [
+        0,
+        15
+       ],
        "f": "2026-12-05",
        "h": "12:00"
       },
@@ -6523,7 +6531,10 @@ window.DATOS = {
      "rival": "CENTRO HISTORICO AA.VV. \"C\"",
      "campo": "Aznalcóllar - ALFREDO LIBRERO CAMPO MUNICIPAL (F11-F7)",
      "superficie": "Hierba Artificial",
-     "goles": null
+     "goles": [
+      9,
+      3
+     ]
     },
     {
      "j": 9,
@@ -6705,79 +6716,79 @@ window.DATOS = {
     {
      "pos": 1,
      "equipo": "C.D. TORO TOCINA LOS ROSALES \"B\"",
-     "pts": 21,
-     "j": 7,
-     "g": 7,
+     "pts": 24,
+     "j": 8,
+     "g": 8,
      "e": 0,
      "p": 0,
-     "gf": 48,
-     "gc": 9
+     "gf": 55,
+     "gc": 11
     },
     {
      "pos": 2,
      "equipo": "C.D. CASTILBLANCO F.C.",
-     "pts": 21,
-     "j": 7,
-     "g": 7,
+     "pts": 24,
+     "j": 8,
+     "g": 8,
      "e": 0,
      "p": 0,
-     "gf": 43,
-     "gc": 6
+     "gf": 48,
+     "gc": 7
     },
     {
      "pos": 3,
      "equipo": "U.D. VILLAVERDE \"B\"",
      "pts": 21,
-     "j": 7,
+     "j": 8,
      "g": 7,
      "e": 0,
-     "p": 0,
-     "gf": 41,
-     "gc": 16
+     "p": 1,
+     "gf": 43,
+     "gc": 23
     },
     {
      "pos": 4,
      "equipo": "C.D. AZNALCOLLAR FUTBOL BASE",
-     "pts": 12,
-     "j": 7,
-     "g": 4,
+     "pts": 15,
+     "j": 8,
+     "g": 5,
      "e": 0,
      "p": 3,
-     "gf": 39,
-     "gc": 24
+     "gf": 48,
+     "gc": 27
     },
     {
      "pos": 5,
      "equipo": "A.D. SAN JOSE \"B\"",
-     "pts": 12,
-     "j": 7,
-     "g": 4,
+     "pts": 15,
+     "j": 8,
+     "g": 5,
      "e": 0,
      "p": 3,
-     "gf": 37,
-     "gc": 26
+     "gf": 39,
+     "gc": 27
     },
     {
      "pos": 6,
-     "equipo": "ATCO. ALGABEÑO \"B\"",
+     "equipo": "ALCALA DEL RIO C.F. \"B\"",
      "pts": 12,
-     "j": 7,
+     "j": 8,
      "g": 4,
      "e": 0,
-     "p": 3,
+     "p": 4,
      "gf": 29,
-     "gc": 18
+     "gc": 20
     },
     {
      "pos": 7,
-     "equipo": "ALCALA DEL RIO C.F. \"B\"",
+     "equipo": "ATCO. ALGABEÑO \"B\"",
      "pts": 12,
-     "j": 7,
+     "j": 8,
      "g": 4,
      "e": 0,
-     "p": 3,
-     "gf": 28,
-     "gc": 18
+     "p": 4,
+     "gf": 30,
+     "gc": 23
     },
     {
      "pos": 8,
@@ -6792,36 +6803,36 @@ window.DATOS = {
     },
     {
      "pos": 9,
-     "equipo": "CENTRO HISTORICO AA.VV. \"C\"",
-     "pts": 2,
-     "j": 7,
-     "g": 0,
+     "equipo": "GUILLENA C.F. \"B\"",
+     "pts": 5,
+     "j": 8,
+     "g": 1,
      "e": 2,
      "p": 5,
-     "gf": 22,
-     "gc": 41
+     "gf": 12,
+     "gc": 43
     },
     {
      "pos": 10,
-     "equipo": "GUILLENA C.F. \"B\"",
+     "equipo": "CENTRO HISTORICO AA.VV. \"C\"",
      "pts": 2,
-     "j": 7,
+     "j": 8,
      "g": 0,
      "e": 2,
-     "p": 5,
-     "gf": 11,
-     "gc": 43
+     "p": 6,
+     "gf": 25,
+     "gc": 50
     },
     {
      "pos": 11,
      "equipo": "LORA C.F. \"B\"",
      "pts": 1,
-     "j": 7,
+     "j": 8,
      "g": 0,
      "e": 1,
-     "p": 6,
+     "p": 7,
      "gf": 9,
-     "gc": 46
+     "gc": 47
     },
     {
      "pos": 12,
@@ -7329,30 +7340,50 @@ window.DATOS = {
       {
        "l": "U.D. VILLAVERDE \"B\"",
        "v": "C.D. TORO TOCINA LOS ROSALES \"B\"",
+       "g": [
+        2,
+        7
+       ],
        "f": "2026-12-04",
        "h": "17:00"
       },
       {
        "l": "C.D. CASTILBLANCO F.C.",
        "v": "ATCO. ALGABEÑO \"B\"",
+       "g": [
+        5,
+        1
+       ],
        "f": "2026-12-04",
        "h": "18:00"
       },
       {
        "l": "C.D. AZNALCOLLAR FUTBOL BASE",
        "v": "CENTRO HISTORICO AA.VV. \"C\"",
+       "g": [
+        9,
+        3
+       ],
        "f": "2026-12-04",
        "h": "18:45"
       },
       {
        "l": "A.D. SAN JOSE \"B\"",
        "v": "ALCALA DEL RIO C.F. \"B\"",
+       "g": [
+        2,
+        1
+       ],
        "f": "2026-12-04",
        "h": "19:00"
       },
       {
        "l": "GUILLENA C.F. \"B\"",
        "v": "LORA C.F. \"B\"",
+       "g": [
+        1,
+        0
+       ],
        "f": "2026-12-05",
        "h": "10:15"
       }
@@ -8208,28 +8239,39 @@ window.DATOS = {
    "tabla": [
     {
      "pos": 1,
-     "equipo": "C.D. ESFUBASA \"B\"",
-     "pts": 21,
-     "j": 7,
+     "equipo": "C.D. CASTILBLANCO F.C.",
+     "pts": 23,
+     "j": 9,
      "g": 7,
-     "e": 0,
+     "e": 2,
      "p": 0,
-     "gf": 46,
-     "gc": 10
+     "gf": 45,
+     "gc": 13
     },
     {
      "pos": 2,
-     "equipo": "C.D. CASTILBLANCO F.C.",
-     "pts": 20,
+     "equipo": "C.D. ESFUBASA \"B\"",
+     "pts": 21,
      "j": 8,
-     "g": 6,
-     "e": 2,
-     "p": 0,
-     "gf": 41,
-     "gc": 10
+     "g": 7,
+     "e": 0,
+     "p": 1,
+     "gf": 49,
+     "gc": 14
     },
     {
      "pos": 3,
+     "equipo": "C.D. MONITORES GERENA",
+     "pts": 15,
+     "j": 8,
+     "g": 4,
+     "e": 3,
+     "p": 1,
+     "gf": 39,
+     "gc": 20
+    },
+    {
+     "pos": 4,
      "equipo": "CAMAS C.F. \"A\"",
      "pts": 14,
      "j": 8,
@@ -8240,29 +8282,29 @@ window.DATOS = {
      "gc": 17
     },
     {
-     "pos": 4,
-     "equipo": "C.D. MONITORES GERENA",
-     "pts": 14,
-     "j": 7,
-     "g": 4,
-     "e": 2,
-     "p": 1,
-     "gf": 38,
-     "gc": 19
-    },
-    {
      "pos": 5,
-     "equipo": "C.D. SANTIPONCE \"A\"",
+     "equipo": "U.D. VILLAVERDE \"B\"",
      "pts": 13,
      "j": 8,
      "g": 4,
      "e": 1,
      "p": 3,
-     "gf": 27,
-     "gc": 25
+     "gf": 24,
+     "gc": 21
     },
     {
      "pos": 6,
+     "equipo": "C.D. SANTIPONCE \"A\"",
+     "pts": 13,
+     "j": 9,
+     "g": 4,
+     "e": 1,
+     "p": 4,
+     "gf": 28,
+     "gc": 27
+    },
+    {
+     "pos": 7,
      "equipo": "C.D. AZNALCOLLAR FUTBOL BASE \"A\"",
      "pts": 12,
      "j": 8,
@@ -8273,7 +8315,7 @@ window.DATOS = {
      "gc": 13
     },
     {
-     "pos": 7,
+     "pos": 8,
      "equipo": "ATCO. ALGABEÑO \"B\"",
      "pts": 11,
      "j": 8,
@@ -8284,37 +8326,26 @@ window.DATOS = {
      "gc": 27
     },
     {
-     "pos": 8,
-     "equipo": "U.D. VILLAVERDE \"B\"",
-     "pts": 10,
-     "j": 7,
-     "g": 3,
-     "e": 1,
-     "p": 3,
-     "gf": 22,
-     "gc": 20
-    },
-    {
      "pos": 9,
      "equipo": "SAN ROQUE BALOMPIE \"D\"",
+     "pts": 10,
+     "j": 9,
+     "g": 3,
+     "e": 1,
+     "p": 5,
+     "gf": 27,
+     "gc": 26
+    },
+    {
+     "pos": 10,
+     "equipo": "ALCALA DEL RIO C.F. \"B\"",
      "pts": 9,
      "j": 8,
      "g": 3,
      "e": 0,
      "p": 5,
-     "gf": 26,
-     "gc": 25
-    },
-    {
-     "pos": 10,
-     "equipo": "ALCALA DEL RIO C.F. \"B\"",
-     "pts": 6,
-     "j": 7,
-     "g": 2,
-     "e": 0,
-     "p": 5,
-     "gf": 19,
-     "gc": 26
+     "gf": 27,
+     "gc": 27
     },
     {
      "pos": 11,
@@ -8342,12 +8373,12 @@ window.DATOS = {
      "pos": 13,
      "equipo": "GUILLENA C.F.",
      "pts": 1,
-     "j": 7,
+     "j": 8,
      "g": 0,
      "e": 1,
-     "p": 6,
-     "gf": 6,
-     "gc": 63
+     "p": 7,
+     "gf": 7,
+     "gc": 71
     }
    ],
    "escudos": {
@@ -8935,24 +8966,40 @@ window.DATOS = {
       {
        "l": "ALCALA DEL RIO C.F. \"B\"",
        "v": "GUILLENA C.F.",
+       "g": [
+        8,
+        1
+       ],
        "f": "2026-12-04",
        "h": "17:30"
       },
       {
        "l": "C.D. MONITORES GERENA",
        "v": "SAN ROQUE BALOMPIE \"D\"",
+       "g": [
+        1,
+        1
+       ],
        "f": "2026-12-04",
        "h": "17:30"
       },
       {
        "l": "U.D. VILLAVERDE \"B\"",
        "v": "C.D. SANTIPONCE \"A\"",
+       "g": [
+        2,
+        1
+       ],
        "f": "2026-12-04",
        "h": "19:00"
       },
       {
        "l": "C.D. ESFUBASA \"B\"",
        "v": "C.D. CASTILBLANCO F.C.",
+       "g": [
+        3,
+        4
+       ],
        "f": "2026-12-05",
        "h": "10:00"
       },
@@ -9767,7 +9814,10 @@ window.DATOS = {
      "rival": "C.D.ATLÉTICO MACARENO",
      "campo": "Aznalcóllar - ALFREDO LIBRERO CAMPO MUNICIPAL (F11-F7)",
      "superficie": "Hierba Artificial",
-     "goles": null
+     "goles": [
+      8,
+      2
+     ]
     },
     {
      "j": 10,
@@ -10000,12 +10050,12 @@ window.DATOS = {
     {
      "pos": 2,
      "equipo": "CLUB ATLÉTICO CENTRAL \"B\"",
-     "pts": 19,
-     "j": 7,
-     "g": 6,
+     "pts": 22,
+     "j": 8,
+     "g": 7,
      "e": 1,
      "p": 0,
-     "gf": 59,
+     "gf": 69,
      "gc": 4
     },
     {
@@ -10078,15 +10128,26 @@ window.DATOS = {
      "pos": 9,
      "equipo": "C.F. POLIDEPORTIVO ALCOSA \"B\"",
      "pts": 8,
-     "j": 7,
+     "j": 8,
      "g": 2,
      "e": 2,
-     "p": 3,
+     "p": 4,
      "gf": 21,
-     "gc": 36
+     "gc": 46
     },
     {
      "pos": 10,
+     "equipo": "C.D. AZNALCOLLAR FUTBOL BASE \"B\"",
+     "pts": 6,
+     "j": 8,
+     "g": 2,
+     "e": 0,
+     "p": 6,
+     "gf": 26,
+     "gc": 45
+    },
+    {
+     "pos": 11,
      "equipo": "C.D. ATLETICO SUMI \"B\"",
      "pts": 4,
      "j": 9,
@@ -10097,7 +10158,7 @@ window.DATOS = {
      "gc": 60
     },
     {
-     "pos": 11,
+     "pos": 12,
      "equipo": "CD. ASOC. DVA. NERVION",
      "pts": 4,
      "j": 8,
@@ -10108,26 +10169,15 @@ window.DATOS = {
      "gc": 38
     },
     {
-     "pos": 12,
-     "equipo": "C.D. AZNALCOLLAR FUTBOL BASE \"B\"",
-     "pts": 3,
-     "j": 7,
-     "g": 1,
-     "e": 0,
-     "p": 6,
-     "gf": 18,
-     "gc": 43
-    },
-    {
      "pos": 13,
      "equipo": "C.D.ATLÉTICO MACARENO",
      "pts": 1,
-     "j": 7,
+     "j": 8,
      "g": 1,
      "e": 1,
-     "p": 5,
-     "gf": 21,
-     "gc": 41
+     "p": 6,
+     "gf": 23,
+     "gc": 49
     },
     {
      "pos": 0,
@@ -10755,12 +10805,20 @@ window.DATOS = {
       {
        "l": "CLUB ATLÉTICO CENTRAL \"B\"",
        "v": "C.F. POLIDEPORTIVO ALCOSA \"B\"",
+       "g": [
+        10,
+        0
+       ],
        "f": "2026-12-04",
        "h": "17:30"
       },
       {
        "l": "C.D. AZNALCOLLAR FUTBOL BASE \"B\"",
        "v": "C.D.ATLÉTICO MACARENO",
+       "g": [
+        8,
+        2
+       ],
        "f": "2026-12-04",
        "h": "17:30"
       },
@@ -10781,6 +10839,11 @@ window.DATOS = {
      "fecha": "2026-12-13",
      "partidos": [
       {
+       "l": "CD. ASOC. DVA. NERVION",
+       "v": "SAN ROQUE BALOMPIE \"B\"",
+       "f": "2026-12-13"
+      },
+      {
        "l": "C.F. POLIDEPORTIVO ALCOSA \"B\"",
        "v": "C.D. ALL SPORTS BERMEJALES",
        "f": "2026-12-13"
@@ -10793,11 +10856,6 @@ window.DATOS = {
       {
        "l": "ATCO. ALGABEÑO \"C\"",
        "v": "C.D. AZNALCOLLAR FUTBOL BASE \"B\"",
-       "f": "2026-12-13"
-      },
-      {
-       "l": "CD. ASOC. DVA. NERVION",
-       "v": "SAN ROQUE BALOMPIE \"B\"",
        "f": "2026-12-13"
       },
       {
@@ -13816,6 +13874,12 @@ window.DATOS = {
      "fecha": "2026-12-11",
      "partidos": [
       {
+       "l": "Espartinas CF",
+       "v": "Camino Viejo CF",
+       "f": "2026-12-11",
+       "h": "17:00"
+      },
+      {
        "l": "CD Híspalis",
        "v": "Real Betis Academy \"Antony\"",
        "f": "2026-12-11",
@@ -13824,11 +13888,6 @@ window.DATOS = {
       {
        "l": "EDM Bormujos",
        "v": "FBJD Puebla",
-       "f": "2026-12-11"
-      },
-      {
-       "l": "Espartinas CF",
-       "v": "Camino Viejo CF",
        "f": "2026-12-11"
       },
       {
@@ -16697,7 +16756,10 @@ window.DATOS = {
      "rival": "MONTILLA C.F.",
      "campo": "Aznalcóllar - ALFREDO LIBRERO CAMPO MUNICIPAL (F11-F7)",
      "superficie": "Hierba Artificial",
-     "goles": null
+     "goles": [
+      0,
+      6
+     ]
     },
     {
      "j": 15,
@@ -16998,6 +17060,17 @@ window.DATOS = {
    "tabla": [
     {
      "pos": 1,
+     "equipo": "MONTILLA C.F.",
+     "pts": 30,
+     "j": 14,
+     "g": 9,
+     "e": 3,
+     "p": 2,
+     "gf": 29,
+     "gc": 13
+    },
+    {
+     "pos": 2,
      "equipo": "PALMA DEL RIO ATLETICO C.F.",
      "pts": 29,
      "j": 12,
@@ -17008,26 +17081,15 @@ window.DATOS = {
      "gc": 10
     },
     {
-     "pos": 2,
-     "equipo": "MONTILLA C.F.",
-     "pts": 27,
-     "j": 13,
-     "g": 8,
-     "e": 3,
-     "p": 2,
-     "gf": 23,
-     "gc": 13
-    },
-    {
      "pos": 3,
      "equipo": "LA PALMA C.F.",
-     "pts": 25,
-     "j": 13,
+     "pts": 26,
+     "j": 14,
      "g": 8,
-     "e": 1,
+     "e": 2,
      "p": 4,
-     "gf": 25,
-     "gc": 12
+     "gf": 27,
+     "gc": 14
     },
     {
      "pos": 4,
@@ -17042,36 +17104,36 @@ window.DATOS = {
     },
     {
      "pos": 5,
-     "equipo": "ARCOS C.F.",
-     "pts": 22,
-     "j": 12,
+     "equipo": "C.D. CABECENSE",
+     "pts": 23,
+     "j": 13,
      "g": 6,
-     "e": 4,
+     "e": 5,
      "p": 2,
-     "gf": 24,
-     "gc": 14
+     "gf": 29,
+     "gc": 17
     },
     {
      "pos": 6,
-     "equipo": "C.D. CABECENSE",
-     "pts": 20,
-     "j": 12,
-     "g": 5,
+     "equipo": "ARCOS C.F.",
+     "pts": 23,
+     "j": 13,
+     "g": 6,
      "e": 5,
      "p": 2,
-     "gf": 24,
+     "gf": 26,
      "gc": 16
     },
     {
      "pos": 7,
      "equipo": "C.D. MONTALBEÑO",
      "pts": 20,
-     "j": 13,
+     "j": 14,
      "g": 5,
      "e": 5,
-     "p": 3,
-     "gf": 20,
-     "gc": 17
+     "p": 4,
+     "gf": 21,
+     "gc": 22
     },
     {
      "pos": 8,
@@ -17187,12 +17249,12 @@ window.DATOS = {
      "pos": 18,
      "equipo": "C.D. INTERNACIONAL DE SEVILLA",
      "pts": 8,
-     "j": 12,
+     "j": 13,
      "g": 2,
      "e": 2,
-     "p": 8,
+     "p": 9,
      "gf": 14,
-     "gc": 35
+     "gc": 41
     },
     {
      "pos": 19,
@@ -18522,18 +18584,30 @@ window.DATOS = {
       {
        "l": "ARCOS C.F.",
        "v": "LA PALMA C.F.",
+       "g": [
+        2,
+        2
+       ],
        "f": "2026-12-04",
        "h": "20:00"
       },
       {
        "l": "C.D. CABECENSE",
        "v": "C.D. MONTALBEÑO",
+       "g": [
+        5,
+        1
+       ],
        "f": "2026-12-04",
        "h": "20:30"
       },
       {
        "l": "C.D. INTERNACIONAL DE SEVILLA",
        "v": "MONTILLA C.F.",
+       "g": [
+        0,
+        6
+       ],
        "f": "2026-12-04",
        "h": "21:00"
       },
@@ -18656,11 +18730,6 @@ window.DATOS = {
        "f": "2026-12-13"
       },
       {
-       "l": "CORIA C.F.",
-       "v": "RAYO SANLUQUEÑO C.D.",
-       "f": "2026-12-13"
-      },
-      {
        "l": "C.D. CABECENSE",
        "v": "AROCHE C.F.",
        "f": "2026-12-13"
@@ -18683,6 +18752,11 @@ window.DATOS = {
       {
        "l": "C.D. MOGUER",
        "v": "U.D. RINCONADA",
+       "f": "2026-12-13"
+      },
+      {
+       "l": "CORIA C.F.",
+       "v": "RAYO SANLUQUEÑO C.D.",
        "f": "2026-12-13"
       },
       {
