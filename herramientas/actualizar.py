@@ -408,14 +408,6 @@ def dia_hora_educa(info, fecha_j):
             if nombre in DIAS_EDUCA and x.weekday() != DIAS_EDUCA[nombre]:
                 AVISOS_FECHA.append(f'Liga Educa: "{info}" no cuadra con el día de la semana (jornada del {fecha_j})')
             return x.strftime('%Y-%m-%d'), hora
-    # Partido adelantado o aplazado a otra semana: se acepta solo si en ±60 días hay UNA única fecha
-    # con ese número de día y ese día de la semana escrito
-    if nombre in DIAS_EDUCA:
-        opciones = [base + timedelta(days=k) for k in range(-60, 61)
-                    if (base + timedelta(days=k)).day == int(m[2]) and (base + timedelta(days=k)).weekday() == DIAS_EDUCA[nombre]]
-        if len(opciones) == 1:
-            print(f'  Liga Educa: "{info}" se juega fuera de su semana (jornada del {fecha_j}) -> {opciones[0]:%Y-%m-%d}')
-            return opciones[0].strftime('%Y-%m-%d'), hora
     AVISOS_FECHA.append(f'Liga Educa: no encuentro el día de "{info}" cerca de la jornada del {fecha_j}')
     return fecha_j, hora
 

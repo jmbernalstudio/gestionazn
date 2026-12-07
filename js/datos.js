@@ -13957,40 +13957,15 @@ window.DATOS = {
        "h": "17:00"
       },
       {
-       "l": "EF Ayto. Gines",
-       "v": "CD Mairena",
-       "f": "2026-12-11",
-       "h": "17:30"
-      },
-      {
        "l": "CD Híspalis",
        "v": "Real Betis Academy \"Antony\"",
        "f": "2026-12-11",
        "h": "17:30"
       },
       {
-       "l": "CD Tor del Rey de Pilas",
-       "v": "CD Isidro Reguera",
-       "f": "2026-12-12",
-       "h": "10:00"
-      },
-      {
        "l": "EDM Bormujos",
        "v": "FBJD Puebla",
-       "f": "2026-12-12",
-       "h": "11:00"
-      },
-      {
-       "l": "La Moneda CF \"Compañerismo\"",
-       "v": "EF Rio Grande",
-       "f": "2026-12-12",
-       "h": "11:30"
-      },
-      {
-       "l": "UD Mairena del Aljarafe",
-       "v": "EEMM Villamanrique",
-       "f": "2026-12-12",
-       "h": "12:45"
+       "f": "2026-12-11"
       },
       {
        "l": "Real Betis Academy \"Abde\"",
@@ -14005,6 +13980,26 @@ window.DATOS = {
       {
        "l": "CF Comarca los Alcores \"B\"",
        "v": "CD Atco. Maribañez",
+       "f": "2026-12-11"
+      },
+      {
+       "l": "EF Ayto. Gines",
+       "v": "CD Mairena",
+       "f": "2026-12-11"
+      },
+      {
+       "l": "CD Tor del Rey de Pilas",
+       "v": "CD Isidro Reguera",
+       "f": "2026-12-11"
+      },
+      {
+       "l": "La Moneda CF \"Compañerismo\"",
+       "v": "EF Rio Grande",
+       "f": "2026-12-11"
+      },
+      {
+       "l": "UD Mairena del Aljarafe",
+       "v": "EEMM Villamanrique",
        "f": "2026-12-11"
       }
      ]
@@ -14072,8 +14067,7 @@ window.DATOS = {
       {
        "l": "EDM Bormujos",
        "v": "Real Betis Academy \"Abde\"",
-       "f": "2026-12-22",
-       "h": "17:45"
+       "f": "2027-01-08"
       },
       {
        "l": "CF Comarca los Alcores \"A\"",
@@ -15589,24 +15583,6 @@ window.DATOS = {
      "fecha": "2026-12-11",
      "partidos": [
       {
-       "l": "Alcalá del Río CF (Fem)",
-       "v": "Club Náutico Sevilla",
-       "f": "2026-12-11",
-       "h": "17:30"
-      },
-      {
-       "l": "UD Mairena del Aljarafe",
-       "v": "Lora CF",
-       "f": "2026-12-12",
-       "h": "11:30"
-      },
-      {
-       "l": "Club Atco. Libertad",
-       "v": "Real Betis Academy \"Bartra\"",
-       "f": "2026-12-12",
-       "h": "12:15"
-      },
-      {
        "l": "Club Atco. Algabeño",
        "v": "CDM Gerena",
        "f": "2026-12-11"
@@ -15617,13 +15593,28 @@ window.DATOS = {
        "f": "2026-12-11"
       },
       {
+       "l": "Club Atco. Libertad",
+       "v": "Real Betis Academy \"Bartra\"",
+       "f": "2026-12-11"
+      },
+      {
        "l": "CD Santiponce",
        "v": "CD Aznalcóllar FB",
        "f": "2026-12-11"
       },
       {
+       "l": "UD Mairena del Aljarafe",
+       "v": "Lora CF",
+       "f": "2026-12-11"
+      },
+      {
        "l": "AD Mosqueo",
        "v": "CMD San Juan",
+       "f": "2026-12-11"
+      },
+      {
+       "l": "Alcalá del Río CF (Fem)",
+       "v": "Club Náutico Sevilla",
        "f": "2026-12-11"
       }
      ]
@@ -15676,8 +15667,7 @@ window.DATOS = {
       {
        "l": "Real Betis Academy \"Bartra\"",
        "v": "CDM Gerena",
-       "f": "2026-12-23",
-       "h": "18:00"
+       "f": "2027-01-08"
       },
       {
        "l": "CD Mairena",
