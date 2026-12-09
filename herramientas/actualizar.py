@@ -343,6 +343,7 @@ def equipo_educa(eq, pool):
         todas = []
         for f in filas:
             fe, ho, fin = cuando_educa(cal, n, f, fecha_j)
+            fe, ho = dia_guardado(eq, cal, n, f, fe, ho, fin, fecha_j)
             todas.append(dict(l=f['local'], v=f['visitante'], g=f['goles'] if fin else None, f=fe, h=ho))
         grupo.append(jornada_grupo(n, fecha_j, todas))
         m = next((f for f in filas if NOSOTROS.search(f['local']) or NOSOTROS.search(f['visitante'])), None)
@@ -356,6 +357,7 @@ def equipo_educa(eq, pool):
         estado = m['info'][0] if m['info'] else ''
         campo = ' '.join(m['info'][1:]) or None
         todo = estado + ' ' + info
+        fecha, hora = dia_guardado(eq, cal, n, m, fecha, hora, bool(re.search(r'Finalizado', todo, re.I)), fecha_j)
         partidos.append(dict(j=n, fecha=fecha, hora=hora, casa=casa, rival=m['visitante'] if casa else m['local'], campo=campo,
                              estado='Aplazado' if re.search(r'aplaz|suspend', todo, re.I) else None,
                              goles=m['goles'] if re.search(r'Finalizado', todo, re.I) else None))
@@ -419,6 +421,33 @@ def cuando_educa(cal, n, f, fecha_j):
     fecha, hora = dia_hora_educa(info, fecha_j)
     estado = f['info'][0] if f['info'] else ''
     return fecha, hora, bool(re.search(r'Finalizado', estado + ' ' + info, re.I))
+
+
+def dia_guardado(eq, cal, n, f, fecha, hora, fin, fecha_j):
+    """La Liga Educa quita del calendario las jornadas ya jugadas, y sin calendario no hay día ni hora reales.
+    Entonces se conserva el día y la hora que ya estaban publicados para ese mismo partido (nunca la fecha de la
+    jornada, que es viernes). Si no hay nada guardado de un partido ya jugado, se avisa para no publicar."""
+    if any(x['jornada'] == n and x['local'] == f['local'] and x['visitante'] == f['visitante'] and x['info'] for x in cal):
+        return fecha, hora
+    pasado = fin or (fecha_j and fecha_j < datetime.now().strftime('%Y-%m-%d'))
+    if not pasado:
+        return fecha, hora
+    viejo = PREVIO.get(eq['id'], {})
+    for p in viejo.get('partidos', []):
+        if p.get('j') == n and p.get('rival') in (f['local'], f['visitante']) and p.get('hora'):
+            return p['fecha'], p['hora']
+    for jg in viejo.get('grupo', []):
+        if jg.get('j') == n:
+            for p in jg.get('partidos', []):
+                if p.get('l') == f['local'] and p.get('v') == f['visitante'] and p.get('h'):
+                    return p['f'], p['h']
+    if not NOSOTROS.search(f['local'] + ' ' + f['visitante']):
+        return fecha, hora  # partido entre rivales ya jugado: solo sale en "Partidos del grupo"
+    AVISOS_FECHA.append(f'Liga Educa: {f["local"]} - {f["visitante"]} (J{n}) ya no sale en el calendario y no tengo su día guardado')
+    return fecha, hora
+
+
+PREVIO = {}  # equipos tal y como estaban publicados antes de esta descarga
 
 
 # ---------- Escudos ----------
@@ -515,10 +544,12 @@ def main():
     solo = set(sys.argv[1:])
     previo = {}
     fichero = RAIZ / 'js' / 'datos.js'
-    if solo and fichero.exists():
+    if fichero.exists():
         txt = fichero.read_text(encoding='utf-8')
         viejo = json.loads(txt[txt.index('{'):txt.rindex('}') + 1])
-        previo = {e['id']: e for e in viejo['equipos'] + viejo.get('externos', [])}
+        PREVIO.update({e['id']: e for e in viejo['equipos'] + viejo.get('externos', [])})
+        if solo:
+            previo = dict(PREVIO)
     bajar('https://www.rfaf.es/pnfg/')
     with ThreadPoolExecutor(6) as pool:
         for lista, clave in ((EQUIPOS, 'equipos'), (EXTERNOS, 'externos')):
