@@ -732,7 +732,8 @@ function gamesView() {
   const week = all.filter(g => g.wk === wk && !g.p.descansa);
   const list = week.filter(g => venue === 'all' || (venue === 'home') === !!g.p.casa)
     .sort((a, b) => a.p.fecha.localeCompare(b.p.fecha) || (a.p.hora || '99').localeCompare(b.p.hora || '99') || ORDEN.indexOf(a.e.id) - ORDEN.indexOf(b.e.id));
-  const done = list.filter(g => g.p.goles), cnt = k => done.filter(g => outcome(g.p) === k).length;
+  /* Los números son siempre del fin de semana entero, aunque se filtre Local o Visitante (si no, el total no cuadra) */
+  const done = week.filter(g => g.p.goles), cnt = k => done.filter(g => outcome(g.p) === k).length;
   const nav = `<div class="wk-nav card">
       <button type="button" class="iconbtn" data-wk="${prev || ''}" ${prev ? '' : 'disabled'} aria-label="Fin de semana anterior">${ic('back')}</button>
       <div class="wk-t"><small>${wk === now ? 'Este fin de semana' : wk < now ? 'Ya jugado' : 'Próximamente'}</small><b>${weekLbl(wk, week.length ? week.map(g => g.p.fecha).sort()[0] : null)}</b></div>
@@ -741,7 +742,7 @@ function gamesView() {
         `<button type="button" data-gv="${k}" aria-pressed="${venue === k}">${l}</button>`).join('')}</div>
       ${wk !== now && weeks.includes(now) ? `<button type="button" class="more wk-now" data-wk="${now}">Volver a este fin de semana</button>` : ''}</div>`;
   const stats = `<div class="kpis wk-k ${done.length ? '' : 'k3'}">
-      <div class="kpi dark blue"><small>Partidos</small><b>${list.length}</b></div>
+      <div class="kpi dark blue"><small>Partidos</small><b>${week.length}</b></div>
       ${done.length ? `<div class="kpi"><small>Ganados</small><b class="ok">${cnt('G')}</b></div><div class="kpi"><small>Empatados</small><b>${cnt('E')}</b></div><div class="kpi"><small>Perdidos</small><b class="bad">${cnt('P')}</b></div>`
         : `<div class="kpi"><small>De local</small><b>${week.filter(g => g.p.casa).length}</b></div><div class="kpi"><small>De visitante</small><b>${week.filter(g => !g.p.casa).length}</b></div>`}</div>`;
   const body = list.length ? `<div class="games">${list.map(g => gameCard(g.e, g.p, own(g.e))).join('')}</div>`
