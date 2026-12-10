@@ -1,6 +1,6 @@
 /* Generado por herramientas/actualizar.py desde rfaf.es y educationleague.es. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-09T13:16:20+00:00",
+ "actualizado": "2026-12-10T13:22:12+00:00",
  "equipos": [
   {
    "id": "senior",
@@ -5667,12 +5667,6 @@ window.DATOS = {
        "h": "16:00"
       },
       {
-       "l": "SEVILLA F.C., S.A.D. \"A\"",
-       "v": "CD. ASOC. DVA. NERVION \"C\"",
-       "f": "2026-12-13",
-       "h": "10:00"
-      },
-      {
        "l": "GUILLENA C.F.",
        "v": "BRENES BALOMPIE \"B\"",
        "f": "2026-12-13",
@@ -5689,6 +5683,11 @@ window.DATOS = {
        "v": "ATCO. ALGABEÑO \"B\"",
        "f": "2026-12-13",
        "h": "16:30"
+      },
+      {
+       "l": "SEVILLA F.C., S.A.D. \"A\"",
+       "v": "CD. ASOC. DVA. NERVION \"C\"",
+       "f": "2026-12-17"
       },
       {
        "l": "CLUB DEPORTIVO ODUCIAROSAL \"B\"",
@@ -19035,18 +19034,8 @@ window.DATOS = {
      "fecha": "2027-01-03",
      "partidos": [
       {
-       "l": "MONTILLA C.F.",
-       "v": "PALMA DEL RIO ATLETICO C.F.",
-       "f": "2027-01-03"
-      },
-      {
-       "l": "U.P. VISO",
-       "v": "UNION BALOMPEDICA LEBRIJANA",
-       "f": "2027-01-03"
-      },
-      {
-       "l": "CORIA C.F.",
-       "v": "C.D. INTERNACIONAL DE SEVILLA",
+       "l": "ARCOS C.F.",
+       "v": "RAYO SANLUQUEÑO C.D.",
        "f": "2027-01-03"
       },
       {
@@ -19055,8 +19044,18 @@ window.DATOS = {
        "f": "2027-01-03"
       },
       {
-       "l": "ARCOS C.F.",
-       "v": "RAYO SANLUQUEÑO C.D.",
+       "l": "U.P. VISO",
+       "v": "UNION BALOMPEDICA LEBRIJANA",
+       "f": "2027-01-03"
+      },
+      {
+       "l": "MONTILLA C.F.",
+       "v": "PALMA DEL RIO ATLETICO C.F.",
+       "f": "2027-01-03"
+      },
+      {
+       "l": "CORIA C.F.",
+       "v": "C.D. INTERNACIONAL DE SEVILLA",
        "f": "2027-01-03"
       },
       {
