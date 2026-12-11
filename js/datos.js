@@ -1,6 +1,6 @@
 /* Generado por herramientas/actualizar.py desde rfaf.es y educationleague.es. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-10T13:22:12+00:00",
+ "actualizado": "2026-12-11T13:19:20+00:00",
  "equipos": [
   {
    "id": "senior",
@@ -1604,11 +1604,6 @@ window.DATOS = {
        "f": "2026-12-20"
       },
       {
-       "l": "EL RONQUILLO C.F.",
-       "v": "CLUB DEPORTIVO GALEONES",
-       "f": "2026-12-20"
-      },
-      {
        "l": "C.D. UNIÓN GERENA",
        "v": "C.D.TORRE REINA",
        "f": "2026-12-20"
@@ -1626,6 +1621,11 @@ window.DATOS = {
       {
        "l": "REAL BETIS BALOMPIE S.A.D.",
        "v": "C.D. ATLÉTICO SAN JUAN",
+       "f": "2026-12-20"
+      },
+      {
+       "l": "EL RONQUILLO C.F.",
+       "v": "CLUB DEPORTIVO GALEONES",
        "f": "2026-12-20"
       }
      ],
@@ -5687,7 +5687,8 @@ window.DATOS = {
       {
        "l": "SEVILLA F.C., S.A.D. \"A\"",
        "v": "CD. ASOC. DVA. NERVION \"C\"",
-       "f": "2026-12-17"
+       "f": "2026-12-16",
+       "h": "18:00"
       },
       {
        "l": "CLUB DEPORTIVO ODUCIAROSAL \"B\"",
@@ -7524,6 +7525,11 @@ window.DATOS = {
      "fecha": "2026-12-20",
      "partidos": [
       {
+       "l": "BRENES BALOMPIE \"B\"",
+       "v": "LORA C.F. \"B\"",
+       "f": "2026-12-20"
+      },
+      {
        "l": "C.D. TORO TOCINA LOS ROSALES \"B\"",
        "v": "C.D. CASTILBLANCO F.C.",
        "f": "2026-12-20"
@@ -7541,11 +7547,6 @@ window.DATOS = {
       {
        "l": "C.D. AZNALCOLLAR FUTBOL BASE",
        "v": "ALCALA DEL RIO C.F. \"B\"",
-       "f": "2026-12-20"
-      },
-      {
-       "l": "BRENES BALOMPIE \"B\"",
-       "v": "LORA C.F. \"B\"",
        "f": "2026-12-20"
       },
       {
@@ -14060,7 +14061,8 @@ window.DATOS = {
       {
        "l": "Espartinas CF",
        "v": "EDM Bormujos",
-       "f": "2026-12-18"
+       "f": "2026-12-17",
+       "h": "19:50"
       },
       {
        "l": "FBJD Puebla",
@@ -17400,7 +17402,7 @@ window.DATOS = {
     {
      "pos": 19,
      "equipo": "AROCHE C.F.",
-     "pts": 3,
+     "pts": 2,
      "j": 13,
      "g": 0,
      "e": 3,
