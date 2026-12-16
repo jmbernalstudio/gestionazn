@@ -1,6 +1,6 @@
 /* Generado por herramientas/actualizar.py desde rfaf.es y educationleague.es. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-15T13:29:31+00:00",
+ "actualizado": "2026-12-16T13:17:44+00:00",
  "equipos": [
   {
    "id": "senior",
@@ -1637,11 +1637,6 @@ window.DATOS = {
        "h": "21:00"
       },
       {
-       "l": "AA.AA. COLSPE",
-       "v": "C.D. SAN JERONIMO",
-       "f": "2026-12-20"
-      },
-      {
        "l": "REAL BETIS BALOMPIE S.A.D.",
        "v": "C.D. ATLÉTICO SAN JUAN",
        "f": "2026-12-20"
@@ -1651,6 +1646,12 @@ window.DATOS = {
        "v": "CLUB DEPORTIVO GALEONES",
        "f": "2026-12-20",
        "h": "11:00"
+      },
+      {
+       "l": "AA.AA. COLSPE",
+       "v": "C.D. SAN JERONIMO",
+       "f": "2026-12-20",
+       "h": "12:00"
       },
       {
        "l": "GUILLENA C.F.",
@@ -12608,16 +12609,16 @@ window.DATOS = {
        "h": "18:00"
       },
       {
-       "l": "CD Toro Tocina Los Rosales (Fem)",
-       "v": "JD Gines",
-       "f": "2026-12-18",
-       "h": "17:00"
-      },
-      {
        "l": "Club Náutico Sevilla",
        "v": "CF Comarca los Alcores",
        "f": "2026-12-18",
        "h": "17:00"
+      },
+      {
+       "l": "CD Toro Tocina Los Rosales (Fem)",
+       "v": "JD Gines",
+       "f": "2026-12-18",
+       "h": "17:30"
       },
       {
        "l": "RCD Nueva Sevilla",
@@ -14379,8 +14380,8 @@ window.DATOS = {
       {
        "l": "CD Isidro Reguera",
        "v": "EEMM Villamanrique",
-       "f": "2026-12-19",
-       "h": "16:00"
+       "f": "2026-12-23",
+       "h": "18:00"
       }
      ]
     },
@@ -14395,6 +14396,12 @@ window.DATOS = {
        "h": "17:45"
       },
       {
+       "l": "Real Betis Academy \"Antony\"",
+       "v": "CD Estrella Aljarafe",
+       "f": "2027-01-13",
+       "h": "18:00"
+      },
+      {
        "l": "CF Comarca los Alcores \"A\"",
        "v": "Espartinas CF",
        "f": "2027-01-08"
@@ -14407,11 +14414,6 @@ window.DATOS = {
       {
        "l": "EF Ayto. Gines",
        "v": "Camino Viejo CF",
-       "f": "2027-01-08"
-      },
-      {
-       "l": "Real Betis Academy \"Antony\"",
-       "v": "CD Estrella Aljarafe",
        "f": "2027-01-08"
       },
       {
