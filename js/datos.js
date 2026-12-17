@@ -1,6 +1,6 @@
 /* Generado por herramientas/actualizar.py desde rfaf.es y educationleague.es. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-16T13:17:44+00:00",
+ "actualizado": "2026-12-17T13:18:55+00:00",
  "equipos": [
   {
    "id": "senior",
@@ -1637,11 +1637,6 @@ window.DATOS = {
        "h": "21:00"
       },
       {
-       "l": "REAL BETIS BALOMPIE S.A.D.",
-       "v": "C.D. ATLÉTICO SAN JUAN",
-       "f": "2026-12-20"
-      },
-      {
        "l": "EL RONQUILLO C.F.",
        "v": "CLUB DEPORTIVO GALEONES",
        "f": "2026-12-20",
@@ -1650,6 +1645,12 @@ window.DATOS = {
       {
        "l": "AA.AA. COLSPE",
        "v": "C.D. SAN JERONIMO",
+       "f": "2026-12-20",
+       "h": "12:00"
+      },
+      {
+       "l": "REAL BETIS BALOMPIE S.A.D.",
+       "v": "C.D. ATLÉTICO SAN JUAN",
        "f": "2026-12-20",
        "h": "12:00"
       },
@@ -4750,10 +4751,10 @@ window.DATOS = {
     {
      "pos": 8,
      "equipo": "SEVILLA F.C., S.A.D. \"A\"",
-     "pts": 17,
-     "j": 10,
+     "pts": 18,
+     "j": 11,
      "g": 5,
-     "e": 2,
+     "e": 3,
      "p": 3,
      "gf": 33,
      "gc": 16
@@ -4761,10 +4762,10 @@ window.DATOS = {
     {
      "pos": 9,
      "equipo": "CD. ASOC. DVA. NERVION \"C\"",
-     "pts": 16,
-     "j": 10,
+     "pts": 17,
+     "j": 11,
      "g": 5,
-     "e": 1,
+     "e": 2,
      "p": 4,
      "gf": 24,
      "gc": 33
@@ -5780,6 +5781,10 @@ window.DATOS = {
       {
        "l": "SEVILLA F.C., S.A.D. \"A\"",
        "v": "CD. ASOC. DVA. NERVION \"C\"",
+       "g": [
+        0,
+        0
+       ],
        "f": "2026-12-16",
        "h": "18:00"
       },
@@ -7018,24 +7023,24 @@ window.DATOS = {
     {
      "pos": 11,
      "equipo": "LORA C.F. \"B\"",
-     "pts": 1,
-     "j": 9,
-     "g": 0,
+     "pts": 4,
+     "j": 10,
+     "g": 1,
      "e": 1,
      "p": 8,
-     "gf": 11,
-     "gc": 54
+     "gf": 19,
+     "gc": 56
     },
     {
      "pos": 12,
      "equipo": "BRENES BALOMPIE \"B\"",
      "pts": 1,
-     "j": 9,
+     "j": 10,
      "g": 0,
      "e": 1,
-     "p": 8,
-     "gf": 9,
-     "gc": 85
+     "p": 9,
+     "gf": 11,
+     "gc": 93
     }
    ],
    "escudos": {
@@ -7654,6 +7659,10 @@ window.DATOS = {
       {
        "l": "BRENES BALOMPIE \"B\"",
        "v": "LORA C.F. \"B\"",
+       "g": [
+        2,
+        8
+       ],
        "f": "2026-12-16",
        "h": "17:30"
       },
@@ -12150,6 +12159,16 @@ window.DATOS = {
     },
     {
      "pos": 2,
+     "equipo": "CA Aznalcázar",
+     "pts": 19,
+     "j": 9,
+     "g": 5,
+     "e": 4,
+     "p": 0,
+     "dif": 17
+    },
+    {
+     "pos": 3,
      "equipo": "RCD Nueva Sevilla",
      "pts": 17,
      "j": 8,
@@ -12157,16 +12176,6 @@ window.DATOS = {
      "e": 2,
      "p": 1,
      "dif": 7
-    },
-    {
-     "pos": 3,
-     "equipo": "CA Aznalcázar",
-     "pts": 16,
-     "j": 8,
-     "g": 4,
-     "e": 4,
-     "p": 0,
-     "dif": 13
     },
     {
      "pos": 4,
@@ -12192,11 +12201,11 @@ window.DATOS = {
      "pos": 6,
      "equipo": "CD Atco. San Martín",
      "pts": 10,
-     "j": 8,
+     "j": 9,
      "g": 3,
      "e": 1,
-     "p": 4,
-     "dif": -7
+     "p": 5,
+     "dif": -11
     },
     {
      "pos": 7,
@@ -12605,6 +12614,10 @@ window.DATOS = {
       {
        "l": "CA Aznalcázar",
        "v": "CD Atco. San Martín",
+       "g": [
+        5,
+        1
+       ],
        "f": "2026-12-16",
        "h": "18:00"
       },
@@ -13278,6 +13291,16 @@ window.DATOS = {
     },
     {
      "pos": 5,
+     "equipo": "Espartinas CF",
+     "pts": 16,
+     "j": 8,
+     "g": 5,
+     "e": 1,
+     "p": 2,
+     "dif": 17
+    },
+    {
+     "pos": 6,
      "equipo": "CD Atco. Maribañez",
      "pts": 16,
      "j": 8,
@@ -13287,7 +13310,7 @@ window.DATOS = {
      "dif": 13
     },
     {
-     "pos": 6,
+     "pos": 7,
      "equipo": "EF Ayto. Gines",
      "pts": 15,
      "j": 7,
@@ -13297,7 +13320,7 @@ window.DATOS = {
      "dif": 14
     },
     {
-     "pos": 7,
+     "pos": 8,
      "equipo": "CD Híspalis",
      "pts": 15,
      "j": 8,
@@ -13307,7 +13330,7 @@ window.DATOS = {
      "dif": 11
     },
     {
-     "pos": 8,
+     "pos": 9,
      "equipo": "La Moneda CF \"Compañerismo\"",
      "pts": 15,
      "j": 8,
@@ -13317,7 +13340,7 @@ window.DATOS = {
      "dif": 5
     },
     {
-     "pos": 9,
+     "pos": 10,
      "equipo": "CD Dani Triana Ar-Rabad",
      "pts": 14,
      "j": 7,
@@ -13325,16 +13348,6 @@ window.DATOS = {
      "e": 2,
      "p": 1,
      "dif": 7
-    },
-    {
-     "pos": 10,
-     "equipo": "Espartinas CF",
-     "pts": 13,
-     "j": 7,
-     "g": 4,
-     "e": 1,
-     "p": 2,
-     "dif": 14
     },
     {
      "pos": 11,
@@ -13360,11 +13373,11 @@ window.DATOS = {
      "pos": 13,
      "equipo": "EDM Bormujos",
      "pts": 9,
-     "j": 7,
+     "j": 8,
      "g": 3,
      "e": 0,
-     "p": 4,
-     "dif": -10
+     "p": 5,
+     "dif": -13
     },
     {
      "pos": 14,
@@ -14326,6 +14339,10 @@ window.DATOS = {
       {
        "l": "Espartinas CF",
        "v": "EDM Bormujos",
+       "g": [
+        3,
+        0
+       ],
        "f": "2026-12-16",
        "h": "18:30"
       },
@@ -16013,12 +16030,6 @@ window.DATOS = {
        "h": "18:30"
       },
       {
-       "l": "CDM Gerena",
-       "v": "CD Mairena",
-       "f": "2026-12-18",
-       "h": "18:50"
-      },
-      {
        "l": "Real Betis Academy \"Bartra\"",
        "v": "Club Atco. Algabeño",
        "f": "2026-12-19",
@@ -16029,6 +16040,12 @@ window.DATOS = {
        "v": "AD Mosqueo",
        "f": "2026-12-19",
        "h": "12:30"
+      },
+      {
+       "l": "CDM Gerena",
+       "v": "CD Mairena",
+       "f": "2027-01-11",
+       "h": "19:15"
       }
      ]
     },
@@ -17263,7 +17280,7 @@ window.DATOS = {
     {
      "j": 17,
      "fecha": "2026-12-20",
-     "hora": null,
+     "hora": "12:00",
      "casa": true,
      "rival": "U.P. VISO",
      "campo": "Aznalcóllar - ALFREDO LIBRERO CAMPO MUNICIPAL (F11-F7)",
@@ -19375,7 +19392,8 @@ window.DATOS = {
       {
        "l": "C.D. INTERNACIONAL DE SEVILLA",
        "v": "U.P. VISO",
-       "f": "2026-12-20"
+       "f": "2026-12-20",
+       "h": "12:00"
       },
       {
        "l": "LA PALMA C.F.",
