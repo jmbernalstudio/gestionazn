@@ -1,6 +1,6 @@
 /* Generado por herramientas/actualizar.py desde rfaf.es y educationleague.es. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-17T13:18:55+00:00",
+ "actualizado": "2026-12-18T13:19:12+00:00",
  "equipos": [
   {
    "id": "senior",
@@ -445,13 +445,13 @@ window.DATOS = {
     {
      "pos": 4,
      "equipo": "J.D. BORMUJOS",
-     "pts": 23,
-     "j": 13,
-     "g": 7,
+     "pts": 26,
+     "j": 14,
+     "g": 8,
      "e": 2,
      "p": 4,
-     "gf": 36,
-     "gc": 21
+     "gf": 41,
+     "gc": 22
     },
     {
      "pos": 5,
@@ -490,12 +490,12 @@ window.DATOS = {
      "pos": 8,
      "equipo": "U.D. LORETO",
      "pts": 20,
-     "j": 12,
+     "j": 13,
      "g": 6,
      "e": 2,
-     "p": 4,
-     "gf": 24,
-     "gc": 22
+     "p": 5,
+     "gf": 25,
+     "gc": 27
     },
     {
      "pos": 9,
@@ -1627,6 +1627,10 @@ window.DATOS = {
       {
        "l": "U.D. LORETO",
        "v": "J.D. BORMUJOS",
+       "g": [
+        1,
+        5
+       ],
        "f": "2026-12-17",
        "h": "21:00"
       },
@@ -4673,6 +4677,17 @@ window.DATOS = {
    "tabla": [
     {
      "pos": 1,
+     "equipo": "SECCION DEPORTIVA FUNDACION REAL BETIS BALOMPIE",
+     "pts": 31,
+     "j": 11,
+     "g": 10,
+     "e": 1,
+     "p": 0,
+     "gf": 74,
+     "gc": 7
+    },
+    {
+     "pos": 2,
      "equipo": "SAN ROQUE BALOMPIE \"A\"",
      "pts": 30,
      "j": 11,
@@ -4683,7 +4698,7 @@ window.DATOS = {
      "gc": 9
     },
     {
-     "pos": 2,
+     "pos": 3,
      "equipo": "LORA C.F. \"B\"",
      "pts": 30,
      "j": 12,
@@ -4691,17 +4706,6 @@ window.DATOS = {
      "e": 0,
      "p": 2,
      "gf": 102,
-     "gc": 7
-    },
-    {
-     "pos": 3,
-     "equipo": "SECCION DEPORTIVA FUNDACION REAL BETIS BALOMPIE",
-     "pts": 28,
-     "j": 10,
-     "g": 9,
-     "e": 1,
-     "p": 0,
-     "gf": 68,
      "gc": 7
     },
     {
@@ -4774,12 +4778,12 @@ window.DATOS = {
      "pos": 10,
      "equipo": "CLUB DEPORTIVO ODUCIAROSAL \"B\"",
      "pts": 11,
-     "j": 10,
+     "j": 11,
      "g": 3,
      "e": 2,
-     "p": 5,
+     "p": 6,
      "gf": 25,
-     "gc": 47
+     "gc": 53
     },
     {
      "pos": 11,
@@ -5791,6 +5795,10 @@ window.DATOS = {
       {
        "l": "CLUB DEPORTIVO ODUCIAROSAL \"B\"",
        "v": "SECCION DEPORTIVA FUNDACION REAL BETIS BALOMPIE",
+       "g": [
+        0,
+        6
+       ],
        "f": "2026-12-17",
        "h": "17:00"
       }
@@ -8479,6 +8487,17 @@ window.DATOS = {
    "tabla": [
     {
      "pos": 1,
+     "equipo": "C.D. ESFUBASA \"B\"",
+     "pts": 27,
+     "j": 10,
+     "g": 9,
+     "e": 0,
+     "p": 1,
+     "gf": 65,
+     "gc": 15
+    },
+    {
+     "pos": 2,
      "equipo": "C.D. CASTILBLANCO F.C.",
      "pts": 26,
      "j": 10,
@@ -8486,17 +8505,6 @@ window.DATOS = {
      "e": 2,
      "p": 0,
      "gf": 50,
-     "gc": 15
-    },
-    {
-     "pos": 2,
-     "equipo": "C.D. ESFUBASA \"B\"",
-     "pts": 24,
-     "j": 9,
-     "g": 8,
-     "e": 0,
-     "p": 1,
-     "gf": 60,
      "gc": 15
     },
     {
@@ -8558,12 +8566,12 @@ window.DATOS = {
      "pos": 8,
      "equipo": "U.D. VILLAVERDE \"B\"",
      "pts": 13,
-     "j": 9,
+     "j": 10,
      "g": 4,
      "e": 1,
-     "p": 4,
+     "p": 5,
      "gf": 26,
-     "gc": 26
+     "gc": 31
     },
     {
      "pos": 9,
@@ -9334,6 +9342,10 @@ window.DATOS = {
       {
        "l": "C.D. ESFUBASA \"B\"",
        "v": "U.D. VILLAVERDE \"B\"",
+       "g": [
+        5,
+        0
+       ],
        "f": "2026-12-17",
        "h": "17:40"
       },
