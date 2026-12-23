@@ -1,6 +1,6 @@
 /* Generado por herramientas/actualizar.py desde rfaf.es y educationleague.es. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-21T13:23:16+00:00",
+ "actualizado": "2026-12-23T13:24:39+00:00",
  "equipos": [
   {
    "id": "senior",
@@ -13433,12 +13433,12 @@ window.DATOS = {
     {
      "pos": 1,
      "equipo": "Real Betis Academy \"Abde\"",
-     "pts": 24,
-     "j": 9,
-     "g": 8,
+     "pts": 27,
+     "j": 10,
+     "g": 9,
      "e": 0,
      "p": 1,
-     "dif": 29
+     "dif": 31
     },
     {
      "pos": 2,
@@ -13554,11 +13554,11 @@ window.DATOS = {
      "pos": 13,
      "equipo": "EDM Bormujos",
      "pts": 9,
-     "j": 8,
+     "j": 9,
      "g": 3,
      "e": 0,
-     "p": 5,
-     "dif": -13
+     "p": 6,
+     "dif": -15
     },
     {
      "pos": 14,
@@ -14618,6 +14618,10 @@ window.DATOS = {
       {
        "l": "EDM Bormujos",
        "v": "Real Betis Academy \"Abde\"",
+       "g": [
+        2,
+        4
+       ],
        "f": "2026-12-22",
        "h": "17:45"
       },
@@ -19735,13 +19739,13 @@ window.DATOS = {
        "f": "2027-01-03"
       },
       {
-       "l": "CASTILLEJA C.F.",
-       "v": "U.D. RINCONADA",
+       "l": "CADIZ C.F., S.A.D.",
+       "v": "ALMODOVAR DEL RIO C.F.",
        "f": "2027-01-03"
       },
       {
-       "l": "CADIZ C.F., S.A.D.",
-       "v": "ALMODOVAR DEL RIO C.F.",
+       "l": "CASTILLEJA C.F.",
+       "v": "U.D. RINCONADA",
        "f": "2027-01-03"
       }
      ],
