@@ -1,6 +1,6 @@
 /* Generado por herramientas/actualizar.py desde rfaf.es y educationleague.es. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-23T13:24:39+00:00",
+ "actualizado": "2026-12-24T13:16:30+00:00",
  "equipos": [
   {
    "id": "senior",
@@ -13452,6 +13452,16 @@ window.DATOS = {
     },
     {
      "pos": 3,
+     "equipo": "EEMM Villamanrique",
+     "pts": 20,
+     "j": 9,
+     "g": 6,
+     "e": 2,
+     "p": 1,
+     "dif": 17
+    },
+    {
+     "pos": 4,
      "equipo": "CD Aznalcóllar FB",
      "pts": 20,
      "j": 8,
@@ -13459,16 +13469,6 @@ window.DATOS = {
      "e": 2,
      "p": 0,
      "dif": 12
-    },
-    {
-     "pos": 4,
-     "equipo": "EEMM Villamanrique",
-     "pts": 17,
-     "j": 8,
-     "g": 5,
-     "e": 2,
-     "p": 1,
-     "dif": 16
     },
     {
      "pos": 5,
@@ -13544,11 +13544,11 @@ window.DATOS = {
      "pos": 12,
      "equipo": "CD Isidro Reguera",
      "pts": 11,
-     "j": 8,
+     "j": 9,
      "g": 3,
      "e": 2,
-     "p": 3,
-     "dif": -2
+     "p": 4,
+     "dif": -3
     },
     {
      "pos": 13,
@@ -14606,6 +14606,10 @@ window.DATOS = {
       {
        "l": "CD Isidro Reguera",
        "v": "EEMM Villamanrique",
+       "g": [
+        4,
+        5
+       ],
        "f": "2026-12-23",
        "h": "18:00"
       }
@@ -15558,16 +15562,26 @@ window.DATOS = {
     },
     {
      "pos": 5,
-     "equipo": "CDM Gerena",
+     "equipo": "Real Betis Academy \"Bartra\"",
      "pts": 15,
-     "j": 7,
+     "j": 8,
      "g": 5,
      "e": 0,
-     "p": 2,
-     "dif": 8
+     "p": 3,
+     "dif": 16
     },
     {
      "pos": 6,
+     "equipo": "CDM Gerena",
+     "pts": 15,
+     "j": 8,
+     "g": 5,
+     "e": 0,
+     "p": 3,
+     "dif": 3
+    },
+    {
+     "pos": 7,
      "equipo": "CMD San Juan",
      "pts": 12,
      "j": 6,
@@ -15575,16 +15589,6 @@ window.DATOS = {
      "e": 0,
      "p": 2,
      "dif": 13
-    },
-    {
-     "pos": 7,
-     "equipo": "Real Betis Academy \"Bartra\"",
-     "pts": 12,
-     "j": 7,
-     "g": 4,
-     "e": 0,
-     "p": 3,
-     "dif": 11
     },
     {
      "pos": 8,
@@ -16292,6 +16296,10 @@ window.DATOS = {
       {
        "l": "Real Betis Academy \"Bartra\"",
        "v": "CDM Gerena",
+       "g": [
+        6,
+        1
+       ],
        "f": "2026-12-23",
        "h": "18:00"
       },
@@ -17801,6 +17809,17 @@ window.DATOS = {
     },
     {
      "pos": 2,
+     "equipo": "UNION BALOMPEDICA LEBRIJANA",
+     "pts": 36,
+     "j": 17,
+     "g": 11,
+     "e": 3,
+     "p": 3,
+     "gf": 35,
+     "gc": 13
+    },
+    {
+     "pos": 3,
      "equipo": "LA PALMA C.F.",
      "pts": 35,
      "j": 17,
@@ -17811,7 +17830,7 @@ window.DATOS = {
      "gc": 15
     },
     {
-     "pos": 3,
+     "pos": 4,
      "equipo": "MONTILLA C.F.",
      "pts": 33,
      "j": 16,
@@ -17822,40 +17841,40 @@ window.DATOS = {
      "gc": 16
     },
     {
-     "pos": 4,
-     "equipo": "UNION BALOMPEDICA LEBRIJANA",
-     "pts": 33,
-     "j": 16,
-     "g": 10,
-     "e": 3,
-     "p": 3,
-     "gf": 34,
-     "gc": 13
-    },
-    {
      "pos": 5,
      "equipo": "ARCOS C.F.",
-     "pts": 30,
-     "j": 16,
+     "pts": 31,
+     "j": 17,
      "g": 8,
-     "e": 6,
+     "e": 7,
      "p": 2,
-     "gf": 34,
-     "gc": 18
+     "gf": 36,
+     "gc": 20
     },
     {
      "pos": 6,
      "equipo": "C.D. CABECENSE",
-     "pts": 26,
-     "j": 16,
-     "g": 7,
+     "pts": 29,
+     "j": 17,
+     "g": 8,
      "e": 5,
      "p": 4,
-     "gf": 35,
+     "gf": 38,
      "gc": 26
     },
     {
      "pos": 7,
+     "equipo": "RAYO SANLUQUEÑO C.D.",
+     "pts": 26,
+     "j": 17,
+     "g": 7,
+     "e": 5,
+     "p": 5,
+     "gf": 36,
+     "gc": 27
+    },
+    {
+     "pos": 8,
      "equipo": "CORIA C.F.",
      "pts": 26,
      "j": 16,
@@ -17864,17 +17883,6 @@ window.DATOS = {
      "p": 4,
      "gf": 26,
      "gc": 18
-    },
-    {
-     "pos": 8,
-     "equipo": "RAYO SANLUQUEÑO C.D.",
-     "pts": 25,
-     "j": 16,
-     "g": 7,
-     "e": 4,
-     "p": 5,
-     "gf": 34,
-     "gc": 25
     },
     {
      "pos": 9,
@@ -17913,12 +17921,12 @@ window.DATOS = {
      "pos": 12,
      "equipo": "U.P. VISO",
      "pts": 21,
-     "j": 15,
+     "j": 16,
      "g": 6,
      "e": 3,
-     "p": 6,
+     "p": 7,
      "gf": 24,
-     "gc": 25
+     "gc": 26
     },
     {
      "pos": 13,
@@ -17935,12 +17943,12 @@ window.DATOS = {
      "pos": 14,
      "equipo": "ISLA CRISTINA C.F.",
      "pts": 16,
-     "j": 16,
+     "j": 17,
      "g": 4,
      "e": 4,
-     "p": 8,
+     "p": 9,
      "gf": 25,
-     "gc": 34
+     "gc": 37
     },
     {
      "pos": 15,
@@ -19706,16 +19714,28 @@ window.DATOS = {
       {
        "l": "ARCOS C.F.",
        "v": "RAYO SANLUQUEÑO C.D.",
+       "g": [
+        2,
+        2
+       ],
        "f": "2027-01-03"
       },
       {
        "l": "C.D. CABECENSE",
        "v": "ISLA CRISTINA C.F.",
+       "g": [
+        3,
+        0
+       ],
        "f": "2027-01-03"
       },
       {
        "l": "U.P. VISO",
        "v": "UNION BALOMPEDICA LEBRIJANA",
+       "g": [
+        0,
+        1
+       ],
        "f": "2027-01-03"
       },
       {
