@@ -1,6 +1,6 @@
 /* Generado por herramientas/actualizar.py desde rfaf.es y educationleague.es. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-24T13:16:30+00:00",
+ "actualizado": "2026-12-29T13:12:37+00:00",
  "equipos": [
   {
    "id": "senior",
@@ -1709,11 +1709,6 @@ window.DATOS = {
        "f": "2027-01-10"
       },
       {
-       "l": "C.D. SAN JERONIMO",
-       "v": "EL RONQUILLO C.F.",
-       "f": "2027-01-10"
-      },
-      {
        "l": "CLUB DEPORTIVO GALEONES",
        "v": "C.D. UNIÓN GERENA",
        "f": "2027-01-10"
@@ -1736,6 +1731,11 @@ window.DATOS = {
       {
        "l": "C.D. ATLÉTICO SAN JUAN",
        "v": "GUILLENA C.F.",
+       "f": "2027-01-10"
+      },
+      {
+       "l": "C.D. SAN JERONIMO",
+       "v": "EL RONQUILLO C.F.",
        "f": "2027-01-10"
       }
      ],
@@ -3914,11 +3914,6 @@ window.DATOS = {
        "f": "2027-01-24"
       },
       {
-       "l": "SAN ROQUE BALOMPIE \"A\"",
-       "v": "C.D. AZNALCÓLLAR FÚTBOL BASE",
-       "f": "2027-01-24"
-      },
-      {
        "l": "C.D. TORRE REINA",
        "v": "CASTILLEJA C.F.",
        "f": "2027-01-24"
@@ -3926,6 +3921,11 @@ window.DATOS = {
       {
        "l": "J.D. BORMUJOS \"B\"",
        "v": "P.D. ROCIERA \"A\"",
+       "f": "2027-01-24"
+      },
+      {
+       "l": "SAN ROQUE BALOMPIE \"A\"",
+       "v": "C.D. AZNALCÓLLAR FÚTBOL BASE",
        "f": "2027-01-24"
       }
      ],
@@ -7816,6 +7816,11 @@ window.DATOS = {
      "fecha": "2027-01-10",
      "partidos": [
       {
+       "l": "LORA C.F. \"B\"",
+       "v": "U.D. RINCONADA \"B\"",
+       "f": "2027-01-10"
+      },
+      {
        "l": "C.D. CASTILBLANCO F.C.",
        "v": "A.D. SAN JOSE \"B\"",
        "f": "2027-01-10"
@@ -7833,11 +7838,6 @@ window.DATOS = {
       {
        "l": "ALCALA DEL RIO C.F. \"B\"",
        "v": "BRENES BALOMPIE \"B\"",
-       "f": "2027-01-10"
-      },
-      {
-       "l": "LORA C.F. \"B\"",
-       "v": "U.D. RINCONADA \"B\"",
        "f": "2027-01-10"
       },
       {
@@ -17537,7 +17537,7 @@ window.DATOS = {
     {
      "j": 18,
      "fecha": "2027-01-03",
-     "hora": null,
+     "hora": "12:00",
      "casa": false,
      "rival": "CORIA C.F.",
      "campo": "Coria - GUADALQUIVIR ESTADIO (F11)",
@@ -19718,7 +19718,8 @@ window.DATOS = {
         2,
         2
        ],
-       "f": "2027-01-03"
+       "f": "2026-12-23",
+       "h": "20:00"
       },
       {
        "l": "C.D. CABECENSE",
@@ -19727,7 +19728,8 @@ window.DATOS = {
         3,
         0
        ],
-       "f": "2027-01-03"
+       "f": "2026-12-23",
+       "h": "20:30"
       },
       {
        "l": "U.P. VISO",
@@ -19736,37 +19738,44 @@ window.DATOS = {
         0,
         1
        ],
-       "f": "2027-01-03"
-      },
-      {
-       "l": "MONTILLA C.F.",
-       "v": "PALMA DEL RIO ATLETICO C.F.",
-       "f": "2027-01-03"
-      },
-      {
-       "l": "CORIA C.F.",
-       "v": "C.D. INTERNACIONAL DE SEVILLA",
-       "f": "2027-01-03"
+       "f": "2026-12-23",
+       "h": "21:00"
       },
       {
        "l": "C.D. ATLETICO ESPELEÑO",
        "v": "AROCHE C.F.",
-       "f": "2027-01-03"
+       "f": "2027-01-02",
+       "h": "17:30"
+      },
+      {
+       "l": "CORIA C.F.",
+       "v": "C.D. INTERNACIONAL DE SEVILLA",
+       "f": "2027-01-03",
+       "h": "12:00"
       },
       {
        "l": "C.D. MOGUER",
        "v": "C.D. MONTALBEÑO",
-       "f": "2027-01-03"
+       "f": "2027-01-03",
+       "h": "12:30"
       },
       {
        "l": "CADIZ C.F., S.A.D.",
        "v": "ALMODOVAR DEL RIO C.F.",
-       "f": "2027-01-03"
+       "f": "2027-01-03",
+       "h": "13:15"
+      },
+      {
+       "l": "MONTILLA C.F.",
+       "v": "PALMA DEL RIO ATLETICO C.F.",
+       "f": "2027-01-03",
+       "h": "17:00"
       },
       {
        "l": "CASTILLEJA C.F.",
        "v": "U.D. RINCONADA",
-       "f": "2027-01-03"
+       "f": "2027-01-03",
+       "h": "17:00"
       }
      ],
      "descansa": [
