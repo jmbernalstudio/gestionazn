@@ -1,6 +1,6 @@
 /* Generado por herramientas/actualizar.py desde rfaf.es y educationleague.es. No editar a mano. */
 window.DATOS = {
- "actualizado": "2026-12-29T13:12:37+00:00",
+ "actualizado": "2026-12-31T13:17:08+00:00",
  "equipos": [
   {
    "id": "senior",
@@ -11369,12 +11369,6 @@ window.DATOS = {
        "h": "11:00"
       },
       {
-       "l": "C.F. POLIDEPORTIVO ALCOSA \"B\"",
-       "v": "C.D.ATLÉTICO MACARENO",
-       "f": "2026-12-19",
-       "h": "11:30"
-      },
-      {
        "l": "CLUB ATLÉTICO CENTRAL \"B\"",
        "v": "ATCO. ALGABEÑO \"C\"",
        "g": [
@@ -11397,6 +11391,11 @@ window.DATOS = {
        ],
        "f": "2026-12-20",
        "h": "10:00"
+      },
+      {
+       "l": "C.F. POLIDEPORTIVO ALCOSA \"B\"",
+       "v": "C.D.ATLÉTICO MACARENO",
+       "f": "2027-01-13"
       }
      ]
     },
